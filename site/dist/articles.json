@@ -32,6 +32,22 @@
   "thumb": "thumbs/7ee24bc2ff.jpg"
  },
  {
+  "id": "9e509e1cc0",
+  "title": "躺平、坚持还是重构：AI时代需要怎样的编程教育",
+  "author": "谢作如",
+  "year": 2026,
+  "issue": "第12期",
+  "magazine": "中小学信息技术教育",
+  "topic": "人工智能教育",
+  "path": "2026年度/中小学信息技术教育-躺平、坚持还是重构：AI时代需要怎样的编程教育.pdf",
+  "size_mb": 1.52,
+  "collections": [
+   "2026年度"
+  ],
+  "pages": 4,
+  "thumb": "thumbs/9e509e1cc0.jpg"
+ },
+ {
   "id": "d0bb268792",
   "title": "走向Vibe“Coding”QuickForm的本地部署和功能升级",
   "author": "陈恩慈",
@@ -62,6 +78,22 @@
   ],
   "pages": 1,
   "thumb": "thumbs/a84c4c4881.jpg"
+ },
+ {
+  "id": "9abf411a60",
+  "title": "新一代人工智能教育的实践探索与发展审思——第九届全国中学人工智能优质课展示交流活动综述",
+  "author": "李俊铧",
+  "year": 2026,
+  "issue": "第7期",
+  "magazine": "中国科技教育",
+  "topic": "人工智能教育",
+  "path": "2026年度/中国科技教育-新一代人工智能教育的实践探索与发展审思——第九届全国中学人工智能优质课展示交流活动综述_李俊铧.pdf",
+  "size_mb": 2.25,
+  "collections": [
+   "2026年度"
+  ],
+  "pages": 6,
+  "thumb": "thumbs/9abf411a60.jpg"
  },
  {
   "id": "a5e3214a2f",
@@ -190,6 +222,22 @@
   ],
   "pages": 3,
   "thumb": "thumbs/ffa9dac406.jpg"
+ },
+ {
+  "id": "e1051f9d28",
+  "title": "QuickForm结合通用智能体升级“听写神器”——能自动批改的英语单词听写检查工具",
+  "author": "谢作如",
+  "year": 2026,
+  "issue": null,
+  "magazine": "中国信息技术教育",
+  "topic": "人工智能教育",
+  "path": "中国信息技术教育-专栏文章-生活技术探究/2026/QuickForm结合通用智能体升级“听写神器”——能自动批改的英语单词听写检查工具_谢作如.pdf",
+  "size_mb": 2.11,
+  "collections": [
+   "中国信息技术教育-专栏文章-生活技术探究"
+  ],
+  "pages": 3,
+  "thumb": "thumbs/e1051f9d28.jpg"
  },
  {
   "id": "df67196106",
@@ -375,7 +423,7 @@
   "issue": "第6期",
   "magazine": "中国科技教育",
   "topic": "人工智能教育",
-  "path": "2025年度/中国科技教育/聚力协同__打造人工智能通识教育本土生态——第八届全国中小学人工智能教育展示活动综述_周华榕.pdf",
+  "path": "2025年度/中国科技教育-聚力协同__打造人工智能通识教育本土生态——第八届全国中小学人工智能教育展示活动综述_周华榕.pdf",
   "size_mb": 2.23,
   "collections": [
    "2025年度"
@@ -592,6 +640,22 @@
   "thumb": "thumbs/57cf0fbcfe.jpg"
  },
  {
+  "id": "bbb9c60205",
+  "title": "中小学人工智能教育中的实验设计",
+  "author": "谢作如",
+  "year": 2025,
+  "issue": "5月",
+  "magazine": "中国信息技术教育",
+  "topic": "人工智能教育",
+  "path": "2025年度/2025.5-中国信息技术教育-中小学人工智能教育中的实验设计_谢作如.pdf",
+  "size_mb": 6.38,
+  "collections": [
+   "2025年度"
+  ],
+  "pages": 7,
+  "thumb": "thumbs/bbb9c60205.jpg"
+ },
+ {
   "id": "9df22fbf77",
   "title": "青少年AI教育：从应用技术到引领未来",
   "author": "谢作如",
@@ -720,6 +784,22 @@
   "thumb": "thumbs/758011e9c1.jpg"
  },
  {
+  "id": "1ccf37bd99",
+  "title": "用XEduHub实现零样本图像分类",
+  "author": "谢作如",
+  "year": 2024,
+  "issue": null,
+  "magazine": "中国信息技术教育",
+  "topic": "其他",
+  "path": "中国信息技术教育-专栏文章-生活技术探究/2024/用XEduHub实现零样本图像分类_谢作如.pdf",
+  "size_mb": 1.83,
+  "collections": [
+   "中国信息技术教育-专栏文章-生活技术探究"
+  ],
+  "pages": 3,
+  "thumb": "thumbs/1ccf37bd99.jpg"
+ },
+ {
   "id": "4c59439a82",
   "title": "用OpenHydra搭建本地人工智能教学平台",
   "author": "谢作如",
@@ -752,6 +832,22 @@
   "thumb": "thumbs/d30c9db33f.jpg"
  },
  {
+  "id": "5cb005b4ce",
+  "title": "当艺术遇上人工智能——用XEduHub为黑白视频上色",
+  "author": "魏静洁",
+  "year": 2024,
+  "issue": null,
+  "magazine": "中国信息技术教育",
+  "topic": "人工智能教育",
+  "path": "中国信息技术教育-专栏文章-生活技术探究/2024/当艺术遇上人工智能——用XEduHub为黑白视频上色_魏静洁.pdf",
+  "size_mb": 2.1,
+  "collections": [
+   "中国信息技术教育-专栏文章-生活技术探究"
+  ],
+  "pages": 3,
+  "thumb": "thumbs/5cb005b4ce.jpg"
+ },
+ {
   "id": "d79c2afdc5",
   "title": "当劳动教育遇上人工智能——探索劳动科创应用的新路径",
   "author": "林淼焱",
@@ -782,6 +878,38 @@
   ],
   "pages": 4,
   "thumb": "thumbs/a3c3254441.jpg"
+ },
+ {
+  "id": "553c8b9c01",
+  "title": "全链路AI课程设计与开发——以视力检测AI助手为例",
+  "author": "邱奕盛",
+  "year": 2024,
+  "issue": null,
+  "magazine": "中国信息技术教育",
+  "topic": "人工智能教育",
+  "path": "中国信息技术教育-专栏文章-生活技术探究/2024/全链路AI课程设计与开发——以视力检测AI助手为例_邱奕盛.pdf",
+  "size_mb": 1.74,
+  "collections": [
+   "中国信息技术教育-专栏文章-生活技术探究"
+  ],
+  "pages": 3,
+  "thumb": "thumbs/553c8b9c01.jpg"
+ },
+ {
+  "id": "94523f8d25",
+  "title": "借助XEduHub，让学生的AI模型作品“流通”起来",
+  "author": "谢作如",
+  "year": 2024,
+  "issue": null,
+  "magazine": "中国信息技术教育",
+  "topic": "人工智能教育",
+  "path": "中国信息技术教育-专栏文章-生活技术探究/2024/借助XEduHub，让学生的AI模型作品“流通”起来_谢作如.pdf",
+  "size_mb": 1.71,
+  "collections": [
+   "中国信息技术教育-专栏文章-生活技术探究"
+  ],
+  "pages": 3,
+  "thumb": "thumbs/94523f8d25.jpg"
  },
  {
   "id": "86e7a4a6dc",
@@ -4618,7 +4746,7 @@
   "author": "谢作如",
   "year": 2012,
   "issue": "第300期",
-  "magazine": "教育家",
+  "magazine": "中国电化教育",
   "topic": "物联网与信息科技",
   "path": "2012年度/在_网络技术应用_中开展实验教学的实践研究_谢作如.pdf",
   "size_mb": 0.32,
