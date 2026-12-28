@@ -24,7 +24,7 @@ xzr-articles/
 ├── config.js                  # ★ 配置：PDF_BASE（同域部署时留空）
 ├── vendor/                    # PDF.js 自带副本（阅读器用，不依赖 CDN）
 ├── 2003年度/ … 2026年度/      # 文章 PDF（按年份）
-├── 中国信息技术教育-专栏文章-对话/ 等   # 文章 PDF（按专栏）
+├── 中国信息技术教育-对话/ 等        # 文章 PDF（按专栏/栏目，如 中国信息技术教育-生活技术探索/）
 └── site/
     ├── build.py               # 索引构建：扫描 PDF → articles.json/articles.js + 缩略图
     ├── overrides.json         # 手动修正个别文章的元数据
